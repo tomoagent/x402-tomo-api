@@ -1,0 +1,28 @@
+{
+  "name": "x402-tomo-api",
+  "version": "1.0.0",
+  "description": "AI-Powered Solana Analysis API with x402 USDC Payments",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ai",
+    "solana",
+    "memecoin",
+    "x402",
+    "usdc",
+    "payments"
+  ],
+  "author": "tomo-agent",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.13.4",
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1",
+    "x402-express": "^1.1.0"
+  }
+}
